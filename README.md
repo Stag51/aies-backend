@@ -1,3 +1,13 @@
+---
+title: AEIS Executive Researcher
+emoji: 🚀
+colorFrom: blue
+colorTo: purple
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # AEIS Executive Researcher • Backend
 
 This is the agentic heart of the AEIS Executive Researcher. It uses **FastAPI** to serve the research API and **LangGraph** to orchestrate the multi-agent research workflow.
