@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain-groq
+langchain-google-genai
+duckduckgo-search
+tavily-python
+python-dotenv
+fastapi
+uvicorn
+python-dotenv
+pydantic
+qdrant-client
+sse-starlette
+langsmith
