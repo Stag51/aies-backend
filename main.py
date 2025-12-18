@@ -33,3 +33,11 @@ app.add_middleware(
 )
 
 app.include_router(router, prefix="/api/v1")
+
+@app.get("/")
+async def root():
+    return {
+        "status": "online",
+        "message": "AEIS Executive Researcher API is running. Access endpoints via /api/v1",
+        "docs": "/docs"
+    }
